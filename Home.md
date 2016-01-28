@@ -2,6 +2,6 @@
 
 ## 目录
 
-* [APIs](APIs)
+* [APIs](apis)
 * [Error messages](error-messages)
 * [Events](events)
